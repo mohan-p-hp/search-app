@@ -1,0 +1,122 @@
+[
+  {
+    "id": "10001",
+    "name": "Alex",
+    "year": 2023,
+    "department": "ISE"
+  },
+  {
+    "id": "10002",
+    "name": "Maria",
+    "year": 2024,
+    "department": "CSE"
+  },
+  {
+    "id": "10003",
+    "name": "Chris",
+    "year": 2022,
+    "department": "EEE"
+  },
+  {
+    "id": "10004",
+    "name": "Sarah",
+    "year": 2025,
+    "department": "ECE"
+  },
+  {
+    "id": "10005",
+    "name": "David",
+    "year": 2023,
+    "department": "AIML"
+  },
+  {
+    "id": "10006",
+    "name": "Emily",
+    "year": 2024,
+    "department": "ISE"
+  },
+  {
+    "id": "10007",
+    "name": "Jason",
+    "year": 2022,
+    "department": "CSE"
+  },
+  {
+    "id": "10008",
+    "name": "Nicole",
+    "year": 2025,
+    "department": "EEE"
+  },
+  {
+    "id": "10009",
+    "name": "Michael",
+    "year": 2023,
+    "department": "ECE"
+  },
+  {
+    "id": "10010",
+    "name": "Olivia",
+    "year": 2024,
+    "department": "AIML"
+  },
+  {
+    "id": "10011",
+    "name": "Daniel",
+    "year": 2022,
+    "department": "ISE"
+  },
+  {
+    "id": "10012",
+    "name": "Laura",
+    "year": 2025,
+    "department": "CSE"
+  },
+  {
+    "id": "10013",
+    "name": "Kevin",
+    "year": 2023,
+    "department": "EEE"
+  },
+  {
+    "id": "10014",
+    "name": "Jessica",
+    "year": 2024,
+    "department": "ECE"
+  },
+  {
+    "id": "10015",
+    "name": "Ryan",
+    "year": 2022,
+    "department": "AIML"
+  },
+  {
+    "id": "10016",
+    "name": "Megan",
+    "year": 2025,
+    "department": "ISE"
+  },
+  {
+    "id": "10017",
+    "name": "Peter",
+    "year": 2023,
+    "department": "CSE"
+  },
+  {
+    "id": "10018",
+    "name": "Ashley",
+    "year": 2024,
+    "department": "EEE"
+  },
+  {
+    "id": "10019",
+    "name": "Joseph",
+    "year": 2022,
+    "department": "ECE"
+  },
+  {
+    "id": "10020",
+    "name": "Hannah",
+    "year": 2025,
+    "department": "AIML"
+  }
+]
